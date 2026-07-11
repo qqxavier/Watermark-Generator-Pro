@@ -1,0 +1,6 @@
+{
+  "name": "A4 Watermark Generator",
+  "description": "Generate tiled watermark images on A4 canvas at 300 PPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
